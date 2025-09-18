@@ -1,0 +1,145 @@
+.
+├── backend
+│   ├── Dockerfile
+│   ├── LICENSE
+│   ├── manage_server.sh
+│   ├── middleware
+│   │   └── authMiddleware.js
+│   ├── models
+│   │   ├── LeaderboardEntry.js
+│   │   ├── Match.js
+│   │   ├── Token.js
+│   │   └── User.js
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── README.md
+│   ├── routes
+│   │   ├── auth.js
+│   │   ├── leaderboard.js
+│   │   └── profile.js
+│   ├── server.js
+│   └── swagger
+│       └── config.js
+├── docker-compose.yml
+├── frontend
+│   ├── Dockerfile
+│   ├── LICENSE
+│   ├── manage_frontend.sh
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── public
+│   │   ├── android-chrome-192x192.png
+│   │   ├── android-chrome-512x512.png
+│   │   ├── apple-touch-icon.png
+│   │   ├── favicon-16x16.png
+│   │   ├── favicon-32x32.png
+│   │   ├── favicon.ico
+│   │   ├── index.html
+│   │   ├── manifest.json
+│   │   ├── OIP10.webp
+│   │   ├── OIP11.webp
+│   │   ├── OIP12.webp
+│   │   ├── OIP13.webp
+│   │   ├── OIP14.webp
+│   │   ├── OIP15.webp
+│   │   ├── OIP16.webp
+│   │   ├── OIP17.webp
+│   │   ├── OIP18.webp
+│   │   ├── OIP19.webp
+│   │   ├── OIP20.webp
+│   │   ├── OIP2.webp
+│   │   ├── OIP3.png
+│   │   ├── OIP4.png
+│   │   ├── OIP5.png
+│   │   ├── OIP6.webp
+│   │   ├── OIP7.webp
+│   │   ├── OIP8.webp
+│   │   ├── OIP9.webp
+│   │   ├── OIP.jpg
+│   │   ├── robots.txt
+│   │   └── sitemap.xml
+│   ├── README.md
+│   ├── src
+│   │   ├── App.css
+│   │   ├── App.test.tsx
+│   │   ├── App.tsx
+│   │   ├── components
+│   │   │   ├── Board.tsx
+│   │   │   ├── Cell.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   ├── ForgotPassword.tsx
+│   │   │   ├── Leaderboard.tsx
+│   │   │   ├── Login.tsx
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── Profile.tsx
+│   │   │   ├── ProtectedRoute.tsx
+│   │   │   ├── Register.tsx
+│   │   │   └── Settings.tsx
+│   │   ├── index.css
+│   │   ├── index.tsx
+│   │   ├── pages
+│   │   │   ├── 404Page.tsx
+│   │   │   ├── Home.tsx
+│   │   │   └── LandingPage.tsx
+│   │   ├── react-app-env.d.ts
+│   │   ├── reportWebVitals.ts
+│   │   ├── setupTests.ts
+│   │   ├── styles.css
+│   │   └── utils
+│   │       ├── ai.ts
+│   │       ├── api.ts
+│   │       └── helpers.ts
+│   └── tsconfig.json
+├── images
+│   ├── 8x8.png
+│   ├── ai-dark.png
+│   ├── ai.png
+│   ├── api-docs.png
+│   ├── demo.gif
+│   ├── forgot-password-dark.png
+│   ├── forgot-password.png
+│   ├── game-dark.png
+│   ├── gameplay.png
+│   ├── game.png
+│   ├── game-settings.png
+│   ├── landing-dark.png
+│   ├── landing.png
+│   ├── leaderboard-dark.png
+│   ├── leaderboard.png
+│   ├── local-dark.png
+│   ├── local.png
+│   ├── login-dark.png
+│   ├── login.png
+│   ├── match-found.png
+│   ├── matchmaking-in-progress.png
+│   ├── mobile-drawer.png
+│   ├── mobile-view.png
+│   ├── online-dark.png
+│   ├── online.png
+│   ├── pre-matchmaking.png
+│   ├── profile-dark.png
+│   ├── profile.png
+│   ├── profile-search.png
+│   ├── register-dark.png
+│   └── register.png
+├── jenkins_cicd.sh
+├── Jenkinsfile
+├── kubernetes
+│   ├── backend-deployment.yaml
+│   ├── backend-service.yaml
+│   ├── configmap.yaml
+│   ├── frontend-deployment.yaml
+│   └── frontend-service.yaml
+├── LICENSE
+├── nginx
+│   ├── docker-compose.yml
+│   ├── Dockerfile
+│   ├── nginx.conf
+│   ├── README.md
+│   └── start_nginx.sh
+├── openapi.yaml
+├── package.json
+├── README.md
+└── tree.txt
+
+15 directories, 128 files
